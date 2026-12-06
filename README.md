@@ -17,6 +17,4 @@ A 1S flight controller circuit designed in KiCad around the **STM32F411CEUx** mi
 - Schematic design documented in KiCad (excluding `*.lck`, `*.kicad_prl`, and `*_Paste.gbr`).
 ```[cite: 18]
 
-*Verification:* Repo-r **About** section-e description ar root-e `README.md` save korle main page-e flight controller-er sob subsystem (`STM32F411CEUx`, `ICM-20602`, boost/LDO, USB-C, motor stage, RC interface) clean-bhabe dekha jabe[cite: 18].
 
-Etar PCB layout ba Gerber file upload niye kono kaaj baki ache?
